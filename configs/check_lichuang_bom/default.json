@@ -1,0 +1,12 @@
+{
+  "bom": [
+    "/Users/liweikang/Downloads/BOM_ESP-VoCat-CoreBoard-V1_0_PCB-ESP-VoCat-CoreBoard-V1_0_2026-07-11-1.csv",
+    "/Users/liweikang/Downloads/BOM_ESP-VoCat-MicBoard-V1_0_PCB-ESP-VoCat-MicBoard-V1_0_2026-07-11-2.csv",
+    "/Users/liweikang/Downloads/BOM_ESP-VoCat-BaseBoard-V1_0_PCB-ESP-VoCat-BaseBoard-V1_0_2026-07-11-0.csv"
+  ],
+  "orders": [
+    "/Users/liweikang/Downloads/立创商城订单详情-SO26061824821.xls",
+    "/Users/liweikang/Downloads/立创商城订单详情-SO2606225740.xls"
+  ],
+  "output_dir": "output/check_lichuang_bom"
+}
